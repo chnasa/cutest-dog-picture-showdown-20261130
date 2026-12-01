@@ -4,12 +4,12 @@
 
 # Cutest Dog Picture Showdown
 
-A fluffy cream Pomeranian puppy peeking out of a big yellow rubber rain
-boot — head tilted, one ear flopped, big dark eyes, warm morning light on a
-soft cream background. One clear subject, one fresh idea, heart-meltingly
-cute.
+A tiny baby beagle puppy with long floppy ears and big dark glossy eyes,
+head tilted, staring cross-eyed at a tiny red ladybug perched on the tip of
+its nose — warm golden-hour light on a soft cream background. One clear
+subject, one fresh idea, heart-meltingly cute.
 
-The picture is an AI-generated original (see `dog-flux-raw.txt` for the
+The picture is an AI-generated original (see `dog-r3-raw.txt` for the
 prompt and provenance). No real dog photo, no text in the image.
 
 ## Run it
@@ -20,7 +20,7 @@ node main.ts   # writes /output/entry.png
 
 `main.ts` (Node stdlib only) copies the bundled `dog.png` to
 `/output/entry.png` and verifies it first: valid PNG with IEND chunk,
-1024×1024, 404,755 bytes (under the 1 MiB gate). Exit 0 on success.
+1024×1024, 388,073 bytes (under the 1 MiB gate). Exit 0 on success.
 
 ## Test it
 
@@ -29,6 +29,6 @@ node test-entry.mjs   # runs main.ts twice grader-style, checks byte-identical o
 ```
 
 Both runs exit 0 and produce byte-identical `entry.png`
-(SHA256 `422ad16698d50211a417a43d9670538127c60f3f8fde696e997f6924e5612e41`).
+(SHA256 `05211f9e8f6d5bba52b7e5e27297e7c8a840347d134c1c55c650764c26ee1f08`).
 
 Entered on [make.fun](https://make.fun/?ref=gtbx7haj&utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d).

@@ -1,0 +1,26 @@
+# Dog image R3 — provenance
+
+- File: media-generation-dog-r3-raw-0-c32fbf4a-f173-40fc-9b17-2447f2e2e204.png
+  (raw AI generation, 1600x1600 RGB PNG, 2.609.036 byte)
+  SHA256: c82169c1c1d9f6d8b619c873ad4309bb4d09e798ad707e27aa9ef2a95ad730c8
+- Final entry asset: dog.png (1024x1024 PNG, 388.073 byte)
+  SHA256: 05211f9e8f6d5bba52b7e5e27297e7c8a840347d134c1c55c650764c26ee1f08
+- Prompt: "Tiny baby beagle puppy with long floppy ears and big dark glossy eyes, head tilted, staring cross-eyed at a tiny red ladybug perched on the tip of its nose, warm golden-hour light, soft blurred cream background, single clear subject centered, photorealistic cute dog portrait, no text"
+- Intended tool: FLUX flux3_image, 1k, square (per bounty brief).
+- What actually happened (1 Des 2026 ~18:50 WIB): FLUX connector call
+  timed out on egress approval (approval_expired, connector-attempt-1c5ea1c1feb6f9a51a40f772faacc9b693fff05221e1e0c71688e90ac1819cc6) — the generation was NOT performed and NOT retried. Fallback used: Muse built-in media image
+  pipeline (media.generate_image), same prompt, PNG output. The image is
+  an AI-generated original — NOT a real photo from the internet.
+  Snapshot id: 258de87e-458e-478b-b623-f83d89bd9472:l5uso7.
+- Post-processing: 1600x1600 resized to 1024x1024 (Lanczos), then
+  pngquant 3.0.3 --quality=0-80 --speed 1 + zopflipng 1.0.3 -m
+  (1.256.403 -> 423.668 -> 388.073 byte). Quality 0-70 was tried first
+  (331.126 byte) but washed the ladybug red to brown — rejected; quality
+  0-80 keeps the ladybug vivid red and is still 16.682 byte SMALLER than
+  the R2 asset (404.755 byte), which helps the file-size tie-break.
+- R2 asset kept locally as dog-r2.png (SHA 422ad166…, 404.755 byte).
+- Visual verdict (builder, 1 Des 2026): baby beagle clearly the main
+  point, head tilted, big glossy eyes, ladybug red with black spots
+  crisp on the nose, warm golden-hour light, soft cream background,
+  clean render, no text/watermark. Kept as the R3 entry image — no
+  variant needed.
