@@ -1,0 +1,21 @@
+# Dog image — provenance
+
+- File: dog-flux-raw.png (raw AI generation, 1600x1600 RGB PNG, 1.677.349 byte)
+  SHA256: 9746ce2a8433a88cda87b12dda92191fdf69bc01e9a749df69eaa88d1b3a10be
+- Final entry asset: dog.png (1024x1024 PNG, 404.755 byte)
+  SHA256: 422ad16698d50211a417a43d9670538127c60f3f8fde696e997f6924e5612e41
+- Prompt: "A fluffy cream Pomeranian puppy peeking out of a big yellow rubber rain boot, head tilted, one ear flopped, big dark eyes, warm morning light, soft cream background, no text. Square composition, single subject centred, photorealistic cute dog portrait."
+- Intended tool: FLUX flux3_image, 1k, square (per bounty brief).
+- What actually happened (1 Des 2026 ~03:00 WIB): FLUX approval still
+  pending (same pending connector approval as the Cutest Cat build), so
+  FLUX was not waited on. Fallback used: Muse built-in media image
+  pipeline (media.generate_image), same prompt, PNG output. The image is
+  an AI-generated original — NOT a real photo from the internet.
+  Snapshot id: 4f88b08b-1cc4-4a9e-8103-73188dc0844e:f1ixz4.
+- Post-processing: 1600x1600 resized to 1024x1024 (Lanczos), then
+  pngquant 3.0.3 + zopflipng 1.0.3 (449.628 -> 404.755 byte).
+- Visual verdict (builder, 1 Des 2026): fluffy cream Pomeranian clearly
+  the main point, peeking from the yellow boot, head tilted, one ear
+  flopped, big dark eyes, warm morning light, soft cream background,
+  clean render, no text/watermark. Kept as the entry image — no variant
+  needed.
